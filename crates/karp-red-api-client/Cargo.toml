@@ -9,4 +9,5 @@ name = "karp_red_api_client"
 path = "src/karp_red_api_client.rs"
 
 [dependencies]
+format_serde_error.workspace = true
 reqwest.workspace = true
