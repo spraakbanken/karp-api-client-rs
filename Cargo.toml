@@ -6,3 +6,6 @@ members = ["crates/karp-red-api-client", "crates/karp-search-api-client"]
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.85.0"
+
+[workspace.dependencies]
+reqwest = "0.13.4"

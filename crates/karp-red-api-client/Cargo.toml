@@ -9,3 +9,4 @@ name = "karp_red_api_client"
 path = "src/karp_red_api_client.rs"
 
 [dependencies]
+reqwest.workspace = true
