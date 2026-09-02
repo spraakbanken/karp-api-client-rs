@@ -5,3 +5,7 @@ version = 4
 [[package]]
 name = "karp-red-api-client"
 version = "0.1.0"
+
+[[package]]
+name = "karp-search-api-client"
+version = "0.1.0"

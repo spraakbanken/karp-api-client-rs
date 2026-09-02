@@ -1,0 +1,11 @@
+[package]
+name = "karp-search-api-client"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[lib]
+name = "karp_search_api_client"
+path = "src/karp_search_api_client.rs"
+
+[dependencies]
