@@ -11,3 +11,4 @@ path = "src/karp_red_api_client.rs"
 [dependencies]
 format_serde_error.workspace = true
 reqwest.workspace = true
+tracing.workspace = true

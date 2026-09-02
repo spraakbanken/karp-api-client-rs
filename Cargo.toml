@@ -10,3 +10,4 @@ rust-version = "1.85.0"
 [workspace.dependencies]
 format_serde_error = "0.3.0"
 reqwest = "0.13.4"
+tracing = "0.1.44"
