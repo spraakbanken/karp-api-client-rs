@@ -9,6 +9,7 @@ name = "karp_red_api_client"
 path = "src/karp_red_api_client.rs"
 
 [dependencies]
+chrono = { workspace = true, features = ["serde"] }
 format_serde_error.workspace = true
 reqwest.workspace = true
 serde = { workspace = true, features = ["derive"] }
