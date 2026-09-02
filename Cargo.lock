@@ -793,6 +793,7 @@ name = "karp-red"
 version = "0.1.0"
 dependencies = [
  "clap",
+ "karp-red-api-client",
  "tokio",
 ]
 

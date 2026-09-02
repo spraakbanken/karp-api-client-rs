@@ -8,6 +8,11 @@ edition = "2024"
 rust-version = "1.85.0"
 
 [workspace.dependencies]
+# local crates
+karp-red-api-client = { path = "crates/karp-red-api-client/" }
+karp-search-api-client = { path = "crates/karp-search-api-client/" }
+
+# external crates
 chrono = "0.4.45"
 clap = "4.6.6"
 format_serde_error = "0.3.0"

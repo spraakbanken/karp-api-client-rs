@@ -10,4 +10,5 @@ path = "src/karp_red.rs"
 
 [dependencies]
 clap = { workspace = true, features = ["derive"] }
+karp-red-api-client.workspace = true
 tokio = { workspace = true, default-features = false, features = ["macros", "rt-multi-thread"] }
