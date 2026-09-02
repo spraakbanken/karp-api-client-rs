@@ -639,6 +639,7 @@ version = "0.1.0"
 dependencies = [
  "format_serde_error",
  "reqwest",
+ "serde",
  "serde_json",
  "tracing",
 ]
