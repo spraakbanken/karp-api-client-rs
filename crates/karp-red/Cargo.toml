@@ -1,0 +1,11 @@
+[package]
+name = "karp-red"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "karp-red"
+path = "src/karp_red.rs"
+
+[dependencies]

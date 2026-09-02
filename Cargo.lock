@@ -681,6 +681,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "karp-red"
+version = "0.1.0"
+
+[[package]]
 name = "karp-red-api-client"
 version = "0.1.0"
 dependencies = [
