@@ -9,3 +9,4 @@ name = "karp-red"
 path = "src/karp_red.rs"
 
 [dependencies]
+tokio = { workspace = true, default-features = false, features = ["macros", "rt-multi-thread"] }
