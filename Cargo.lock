@@ -789,15 +789,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "karp-red"
-version = "0.1.0"
-dependencies = [
- "clap",
- "karp-red-api-client",
- "tokio",
-]
-
-[[package]]
 name = "karp-red-api-client"
 version = "0.1.0"
 dependencies = [
@@ -808,6 +799,16 @@ dependencies = [
  "serde_json",
  "tracing",
  "ulid",
+]
+
+[[package]]
+name = "karp-red-cli"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "karp-red-api-client",
+ "serde_json",
+ "tokio",
 ]
 
 [[package]]

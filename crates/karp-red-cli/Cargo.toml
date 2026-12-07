@@ -1,5 +1,5 @@
 [package]
-name = "karp-red"
+name = "karp-red-cli"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
@@ -11,4 +11,5 @@ path = "src/karp_red.rs"
 [dependencies]
 clap = { workspace = true, features = ["derive"] }
 karp-red-api-client.workspace = true
+serde_json.workspace = true
 tokio = { workspace = true, default-features = false, features = ["macros", "rt-multi-thread"] }

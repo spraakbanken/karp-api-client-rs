@@ -1,3 +1,5 @@
+use std::io;
+
 use karp_red_api_client::client::Client;
 
 use crate::core;
@@ -9,6 +11,9 @@ impl core::Command for options::Query {
         let client = Client::new();
 
         let resp = client.search().query(&resources).await.unwrap();
-        dbg!(&resp);
+        // dbg!(&resp);
+        let mut out = io::stdout();
+
+        serde_json::to_writer(&mut out, &resp).unwrap();
     }
 }
