@@ -940,6 +940,10 @@ dependencies = [
 [[package]]
 name = "query-karp-red-async"
 version = "0.1.0"
+dependencies = [
+ "karp-red-api-client",
+ "tokio",
+]
 
 [[package]]
 name = "quinn"

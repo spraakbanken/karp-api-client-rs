@@ -5,3 +5,5 @@ edition.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+karp-red-api-client.workspace = true
+tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
